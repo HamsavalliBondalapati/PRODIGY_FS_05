@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Social Media App</h1>
+
+<a href="/logout">Logout</a>
+
+<div class="container">
+
+<form action="/createpost" method="POST" enctype="multipart/form-data">
+
+    <textarea name="caption" placeholder="Write a post"></textarea>
+
+    <input type="file" name="image">
+
+    <button type="submit">Post</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
